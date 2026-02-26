@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"patient":{"$numberInt":"1"}},"name":"patient_1"},{"v":{"$numberInt":"2"},"key":{"pharmacy":{"$numberInt":"1"},"status":{"$numberInt":"1"}},"name":"pharmacy_1_status_1"}],"uuid":"ada609859e05425d85b9ecef5fe5c22d","collectionName":"medicineorders","type":"collection"}
